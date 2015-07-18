@@ -95,3 +95,5 @@ server {
     } 
 }
 ```
+
+**Enjoy Tartan!**
